@@ -21,6 +21,13 @@ export const auth = betterAuth({
   emailAndPassword: { 
     enabled: true 
   },
+advanced: {
+        defaultCookieAttributes: {
+            sameSite: 'none',
+            secure: true,
+        },
+    },
+
   user: {
     additionalFields: {
       role: { 
