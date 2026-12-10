@@ -38,7 +38,7 @@ advanced: {
       },
     },
   },
-  // plugins: [
-  //   jwt(),
-  // ],
+  plugins: [
+    jwt(),
+  ],
 });
