@@ -19,10 +19,17 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 
+// app.use(cors({
+//   origin: ["http://localhost:3000","https://mentorlagbe-clientside-u9i8.vercel.app"], 
+//   credentials: true,               
+//   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"], 
+//   allowedHeaders: ["Content-Type", "Authorization", "Origin", "Accept"]
+// }));
+
 app.use(cors({
-  origin: ["http://localhost:3000","https://mentorlagbe-clientside-u9i8.vercel.app"], 
-  credentials: true,               
-  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"], 
+  origin: ["https://mentorlagbe-clientside-u9i8.vercel.app", "http://localhost:3000"],
+  credentials: true,
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization", "Origin", "Accept"]
 }));
 
